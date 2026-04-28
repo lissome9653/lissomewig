@@ -4,7 +4,8 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { PageHeader } from "@/components/PageHeader";
 import { CTA } from "@/components/sections/CTA";
-import { MonitorPlay, MapPin, Phone, ArrowRight } from "lucide-react";
+import { MapPin, Phone, ArrowRight } from "lucide-react";
+import { YoutubeIcon } from "@/components/icons/YoutubeIcon";
 import { storeGallery, storeChannels } from "@/data/store";
 import { contact } from "@/data/site";
 
@@ -55,7 +56,7 @@ export default function StorePage() {
               className="group flex items-center gap-4 p-6 rounded-2xl bg-white border border-charcoal-200 hover:border-gold-500/60 transition-all"
             >
               <span className="flex-none size-12 rounded-full bg-gold-100 text-gold-600 flex items-center justify-center group-hover:bg-gold-500 group-hover:text-white transition-colors">
-                <MonitorPlay className="size-5" />
+                <YoutubeIcon className="size-5" />
               </span>
               <div className="flex-1">
                 <div className="text-xs font-mono text-gold-600 mb-1">

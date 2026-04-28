@@ -3,7 +3,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "motion/react";
-import { ArrowRight, MonitorPlay, MapPin } from "lucide-react";
+import { ArrowRight, MapPin } from "lucide-react";
+import { YoutubeIcon } from "@/components/icons/YoutubeIcon";
 import { storeSection, storeGallery, storeChannels } from "@/data/store";
 
 export function FeaturedProjects() {
@@ -95,7 +96,7 @@ export function FeaturedProjects() {
             className="group flex items-center gap-5 p-6 md:p-7 rounded-2xl bg-charcoal-900 text-white border border-charcoal-800 hover:border-gold-500/60 transition-all"
           >
             <span className="flex-none size-12 md:size-14 rounded-full bg-gold-500/20 text-gold-400 flex items-center justify-center group-hover:bg-gold-500 group-hover:text-white transition-colors">
-              <MonitorPlay className="size-6" />
+              <YoutubeIcon className="size-6" />
             </span>
             <div className="flex-1">
               <div className="text-xs font-mono tracking-widest text-gold-400 mb-1">

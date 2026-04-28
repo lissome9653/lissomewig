@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Mail, Phone, Clock, MonitorPlay, MapPin } from "lucide-react";
+import { Mail, Phone, Clock, MapPin } from "lucide-react";
+import { YoutubeIcon } from "@/components/icons/YoutubeIcon";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { PageHeader } from "@/components/PageHeader";
@@ -75,7 +76,7 @@ export default function ContactPage() {
                     위치·후기 보기
                   </a>
                 </ContactItem>
-                <ContactItem icon={<MonitorPlay className="size-5" />} label="유튜브">
+                <ContactItem icon={<YoutubeIcon className="size-5" />} label="유튜브">
                   <a
                     href={contact.social.youtube}
                     target="_blank"

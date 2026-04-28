@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Mail, Phone, MapPin, MonitorPlay } from "lucide-react";
+import { Mail, Phone, MapPin } from "lucide-react";
+import { YoutubeIcon } from "@/components/icons/YoutubeIcon";
 import { siteConfig, navigation, contact } from "@/data/site";
 
 export function Footer() {
@@ -91,7 +92,7 @@ export function Footer() {
                 </a>
               </li>
               <li className="flex items-start gap-3">
-                <MonitorPlay className="size-4 text-gold-400 shrink-0 mt-0.5" />
+                <YoutubeIcon className="size-4 text-gold-400 shrink-0 mt-0.5" />
                 <a
                   href={contact.social.youtube}
                   target="_blank"
