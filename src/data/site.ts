@@ -12,7 +12,7 @@ export const siteConfig = {
   tagline: "프리미엄 맞춤 가발 전문점",
   description:
     "1:1 책임 시술과 100% 인모 핸드메이드 가발을 제공하는 프리미엄 토탈가발샵. 본점 소개 및 가맹점 모집 안내.",
-  url: "https://ressomwig.com",
+  url: "https://lissomewig.com",
 };
 
 export const contact = {

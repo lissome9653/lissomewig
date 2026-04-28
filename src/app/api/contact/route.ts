@@ -53,7 +53,7 @@ export async function POST(request: Request) {
     const html = `
       <div style="font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;max-width:640px;margin:0 auto;padding:24px;background:#fbfaf7;">
         <div style="background:#fff;border-radius:16px;padding:32px;box-shadow:0 1px 3px rgba(0,0,0,0.05);">
-          <div style="font-size:12px;letter-spacing:0.2em;color:#c9a558;font-weight:600;margin-bottom:8px;">RESSOMWIG · NEW INQUIRY</div>
+          <div style="font-size:12px;letter-spacing:0.2em;color:#c9a558;font-weight:600;margin-bottom:8px;">LISSOMEWIG · NEW INQUIRY</div>
           <h1 style="margin:0 0 24px 0;font-size:22px;color:#0f1d3a;font-weight:700;">${escape(inquiryType)} — ${escape(name)}님</h1>
           <table style="width:100%;border-collapse:collapse;font-size:14px;">
             ${row("이름", name)}
@@ -69,7 +69,7 @@ export async function POST(request: Request) {
             <div style="color:#0f1d3a;line-height:1.7;white-space:pre-wrap;">${escape(message)}</div>
           </div>
           <div style="margin-top:24px;padding-top:16px;border-top:1px solid #e5e7eb;font-size:12px;color:#6b7280;">
-            ressomwig.com · 자동 발송 메일
+            lissomewig.com · 자동 발송 메일
           </div>
         </div>
       </div>

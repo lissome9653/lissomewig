@@ -25,7 +25,7 @@ export function CTA() {
             transition={{ duration: 0.5 }}
             className="text-xs font-mono tracking-[0.3em] text-white/90 mb-5"
           >
-            JOIN RESSOMWIG
+            JOIN LISSOMEWIG
           </motion.div>
 
           <motion.h2
